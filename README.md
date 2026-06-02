@@ -245,7 +245,7 @@ ls -al ../submission
 
 ---
 
-## 10) 향후 개선 방향
+## 9) 향후 개선 방향
 
 - 단순 제출 파일 앙상블을 넘어, 여러 실험의 후보군을 통합한 뒤 reranker를 재실행하는 candidate pool ensemble 구조로 고도화한다.
 - Qwen Dense, BM25, Snowflake, chunk/subject branch 등 서로 다른 검색기의 장점을 살려 retrieval recall을 높이는 방향으로 개선한다.
@@ -258,7 +258,7 @@ ls -al ../submission
 
 ---
 
-## 11) 한 줄 요약
+## 10) 한 줄 요약
 
 이 프로젝트는 **과학 질의응답 RAG 대회에서 reference 문서 검색 성능 향상을 목표로, query 처리 + blank 판단 + hybrid retrieval + chunk 검색 + Qwen reranker + 후처리를 통합한 최종 코드**입니다.
 
